@@ -1,0 +1,10 @@
+{
+    "name": "acme/alpha",
+    "description": "Example package alpha",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Acme\\Alpha\\": "src/"
+        }
+    }
+}
