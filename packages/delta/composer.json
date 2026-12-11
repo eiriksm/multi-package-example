@@ -1,0 +1,5 @@
+{
+    "name": "acme/delta",
+    "description": "Example package delta",
+    "license": "MIT"
+}
